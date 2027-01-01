@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.dev.vars
+*.db
+*.sqlite*
+.agent-bridge/
+.sisyphus/
+.opencode/
+SESSION-HANDOFF/
